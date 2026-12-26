@@ -1,0 +1,6 @@
+/target/
+/DublData/
+*.wixobj
+*.wixpdb
+*.pdb
+*.log
